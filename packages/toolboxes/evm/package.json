@@ -4,7 +4,7 @@
     "@swapkit/helpers": "workspace:*",
     "ethers": "6.11.1"
   },
-  "description": "THORSwap evm",
+  "description": "SwapKit - Toolbox evm",
   "devDependencies": {
     "@nomicfoundation/hardhat-ethers": "3.0.5",
     "@nomicfoundation/hardhat-network-helpers": "1.0.10",
@@ -16,10 +16,7 @@
     "@swapkit/helpers": "workspace:*",
     "ethers": "6.11.1"
   },
-  "files": [
-    "src/",
-    "dist/"
-  ],
+  "files": ["src/", "dist/"],
   "homepage": "https://github.com/thorswap/SwapKit",
   "license": "Apache-2.0",
   "main": "./dist/index.js",
