@@ -1,8 +1,8 @@
 {
   "author": "swapkit-oss",
   "dependencies": {
-    "@polkadot/api": "10.12.6",
-    "@polkadot/api-base": "10.12.6",
+    "@polkadot/api": "12.1.1",
+    "@polkadot/api-base": "12.1.1",
     "@polkadot/keyring": "12.6.2",
     "@polkadot/util": "12.6.2",
     "@polkadot/util-crypto": "12.6.2",
@@ -10,7 +10,7 @@
   },
   "description": "SwapKit - Toolbox substrate",
   "devDependencies": {
-    "@polkadot/types": "10.12.6"
+    "@polkadot/types": "12.1.1"
   },
   "files": [
     "src/",
