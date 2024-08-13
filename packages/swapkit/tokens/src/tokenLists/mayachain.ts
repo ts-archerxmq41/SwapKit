@@ -2,7 +2,7 @@ export const list = {
   provider: "MAYACHAIN",
   chainId: "mayachain-mainnet-v1",
   name: "MAYACHAIN",
-  timestamp: "2024-08-06T16:30:34.262Z",
+  timestamp: "2024-08-08T08:30:25.495Z",
   version: {
     major: 1,
     minor: 0,
