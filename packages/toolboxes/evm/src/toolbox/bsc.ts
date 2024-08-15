@@ -4,7 +4,7 @@ import type { BrowserProvider, JsonRpcProvider, Signer } from "ethers";
 import type { CovalentApiType } from "../api/covalentApi.ts";
 import { covalentApi } from "../api/covalentApi.ts";
 import { type EVMTxBaseParams, estimateTransactionFee, getBalance } from "../index.ts";
-import { BaseEVMToolbox } from "./BaseEVMToolbox.ts";
+import { EVMToolbox } from "./EVMToolbox.ts";
 
 const getNetworkParams = () => ({
   chainId: ChainId.BinanceSmartChainHex,
@@ -26,11 +26,11 @@ export const BSCToolbox = ({
   provider: JsonRpcProvider | BrowserProvider;
 }) => {
   const bscApi = api || covalentApi({ apiKey: covalentApiKey, chainId: ChainId.BinanceSmartChain });
-  const baseToolbox = BaseEVMToolbox({ provider, signer, isEIP1559Compatible: false });
+  const evmToolbox = EVMToolbox({ provider, signer, isEIP1559Compatible: false });
   const chain = Chain.BinanceSmartChain;
 
   return {
-    ...baseToolbox,
+    ...evmToolbox,
     getNetworkParams,
     estimateTransactionFee: (txObject: EVMTxBaseParams, feeOptionKey: FeeOption) =>
       estimateTransactionFee(txObject, feeOptionKey, chain, provider, false),
