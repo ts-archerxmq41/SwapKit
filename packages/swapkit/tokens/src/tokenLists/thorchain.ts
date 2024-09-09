@@ -2,7 +2,7 @@ export const list = {
   provider: "THORCHAIN",
   chainId: "thorchain-mainnet-v1",
   name: "THORCHAIN",
-  timestamp: "2024-08-26T08:30:39.688Z",
+  timestamp: "2024-08-27T16:30:38.383Z",
   version: {
     major: 1,
     minor: 0,
