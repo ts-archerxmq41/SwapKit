@@ -1,26 +1,8 @@
 import { buildPackage } from "../../tools/builder";
+import { exports } from "./package.json";
 
-const wallets = [
-  "bitget",
-  "coinbase",
-  "ctrl",
-  "evm-extensions",
-  "exodus",
-  "keepkey",
-  "keepkey-bex",
-  "keplr",
-  "keystore",
-  "ledger",
-  "okx",
-  "onekey",
-  "phantom",
-  "polkadotjs",
-  "radix",
-  "talisman",
-  "trezor",
-  "walletconnect",
-];
+const entrypoints = Object.entries(exports).map(([, { types }]) => types);
 
 buildPackage({
-  entrypoints: ["./src/index.ts", ...wallets.map((wallet) => `./src/${wallet}/index.ts`)],
+  entrypoints,
 });
